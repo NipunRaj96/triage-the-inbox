@@ -31,7 +31,7 @@ All metrics scored by official `data/grader.py` across 2,309 evaluation rows (`d
 
 - **Inference Cost:** **$0.00** per 1,000 messages (Zero LLM API calls, local CPU execution).
 - **Offline Batch Latency (Concurrency = 1):** Mean 46.1 ms, p50 46.4 ms, p95 55.8 ms.
-- **Worker Configuration & Production Scaling:** Single-worker execution was chosen deliberately for this evaluation benchmark to maintain a clean, minimal local process footprint. In production, launching Uvicorn with multiple worker processes matching host CPU cores (`uvicorn app.main:app --workers $(nproc)`) eliminates single-worker CPU serialization and brings multi-user p95 latency down close to the ~55 ms single-request level.
+- **Worker Configuration & Production Scaling:** Single-worker execution was chosen deliberately for this evaluation benchmark to maintain a clean, minimal local process footprint. In production, launching Uvicorn with multiple worker processes matching host CPU cores (`uvicorn app.main:app --workers $(nproc)`) eliminates single-worker CPU serialization and brings multi-user p95 latency down close to the ~55 ms single-request level
 
 ---
 
